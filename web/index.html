@@ -1,19 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Rogue WASM</title>
-  </head>
-  <body>
-    <main>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rogue WASM</title>
+
+  <style>
+    .row {
+      display: flex;
+    }
+
+    .row_cell {
+      flex: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="row">
+    <div class="row_cell" style="text-align: center;">
       <h1>Rogue WASM</h1>
-      <p>Click to call the Rust wasm function:</p>
-      <label>
-        Name:
-        <input id="name-input" type="text" value="Rustacean" />
-      </label>
-      <button id="hello-btn">Say hello</button>
-    </main>
-  </body>
+    </div>
+  </div>
+  <div class="row">
+    <div class="row_cell" id="rogueCanvas">
+
+    </div>
+    <div class="row_cell" id="statsContainer" style="padding:15px">
+      <h2>Stats</h2>
+    </div>
+    <p>
+      <span>
+        <b>HitPoints:</b>
+      </span>&nbsp;<span id="hitPoints">0</span>&nbsp;/&nbsp;<span id="maxHitPoints">0</span>
+    </p>
+    <p>
+      <span>
+        <b>Moves:</b>
+      </span>&nbsp;<span id="moves">0</span>
+    </p>
+  </div>
+
+</body>
+
 </html>
